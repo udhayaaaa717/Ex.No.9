@@ -128,14 +128,15 @@ By replacing generic adjectives with technical camera terminology and specific m
 
 1. Original Video for reference.
    
-
 https://github.com/user-attachments/assets/018c60cc-ecd3-4758-919d-9897e0048cce
 
+3. Final AI-Generated Video.
 
-2. Final AI-Generated Video.
-3. Basic and Refined Prompts.
-4. Prompt Comparison Report.
-5. Observations and Adjustments.
+https://github.com/user-attachments/assets/dd31f595-cac8-4c3f-ade3-ab9d620cd643
+
+4. Basic and Refined Prompts.
+5. Prompt Comparison Report.
+6. Observations and Adjustments.
 
 ## 🧠 Conclusion
 

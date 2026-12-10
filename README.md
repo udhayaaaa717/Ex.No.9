@@ -45,6 +45,9 @@ Tools/LLMs for Video Generation:
 
 # Deliverables:
 1.	The Original Video: Provided Video for reference.
+  
+https://github.com/user-attachments/assets/50c67d36-be71-48e1-b4fd-6ad735ffb745
+
 2.	The Final Generated Video: The Video created using your refined prompt.
 3.	Prompts Used: The text prompts created during the experiment.
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated Videos, along with any adjustments made to the prompt.

@@ -127,6 +127,11 @@ By replacing generic adjectives with technical camera terminology and specific m
 ## 📦 Deliverables
 
 1. Original Video for reference.
+   
+
+https://github.com/user-attachments/assets/018c60cc-ecd3-4758-919d-9897e0048cce
+
+
 2. Final AI-Generated Video.
 3. Basic and Refined Prompts.
 4. Prompt Comparison Report.
